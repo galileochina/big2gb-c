@@ -11,3 +11,5 @@ tests/tmp/
 # editor / OS
 .DS_Store
 *.swp
+
+*.tar.gz
