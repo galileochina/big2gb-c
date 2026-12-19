@@ -1,0 +1,13 @@
+# build artifacts
+convert
+*.o
+*.d
+*.log
+copy_log.txt
+
+# test output
+tests/tmp/
+
+# editor / OS
+.DS_Store
+*.swp
