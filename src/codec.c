@@ -1,8 +1,7 @@
 /*
  * codec.c - byte-level Big5 <-> GB2312 conversion.
  *
- * Byte-for-byte port of big5gb/codec.py and of the historical convert.c
- * routines read_big2gb()/write_gb2big(). Invalid pairs and out-of-range
+ * Byte-for-byte port of big5gb/codec.py. Invalid pairs and out-of-range
  * table indexes pass through unchanged; a trailing single byte is kept.
  *
  * SPDX-License-Identifier: GPL-2.0-or-later
