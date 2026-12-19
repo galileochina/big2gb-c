@@ -12,4 +12,6 @@ tests/tmp/
 .DS_Store
 *.swp
 
+# archives are tracked only under tests/fixtures/
 *.tar.gz
+!tests/fixtures/*.tar.gz

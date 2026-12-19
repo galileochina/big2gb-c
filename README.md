@@ -32,6 +32,11 @@ make install         # optional: install to /usr/local
 Requires a C11 compiler (`cc`, `gcc`, or `clang`). Override the toolchain with
 `CC=clang make`, and the install location with `PREFIX=~/.local make install`.
 
+The `tests/fixtures/` archives are a real Firebird BBS site archived twice,
+once in Big5 and once in GB2312. The test suite converts a file from the Big5
+archive and asserts it matches the corresponding file in the GB archive byte
+for byte.
+
 ## Usage
 
 ```
@@ -78,6 +83,9 @@ big2gb-c/
 │   ├── b2g_table     # Big5 -> GB2312 pairs  (27946 bytes)
 │   └── g2b_table     # GB2312 -> Big5 pairs  (15228 bytes)
 └── tests/
+    ├── fixtures/
+    │   ├── FB30LiteBIG5.tar.gz   # BBS site snapshot in Big5
+    │   └── FB30LiteGB.tar.gz     # same site in GB2312
     └── run_tests.sh
 ```
 
